@@ -85,7 +85,7 @@ index.html                 page structure and static sections
 src/content.js             all 19 syllabus points, examples, images and questions
 src/app.js                 icons, card rendering, nine labs, quizzes and motion
 src/styles.css             field-notebook design system and responsive rules
-public/ppt-assets/         deck photos + six credited Wikimedia Commons photos + footer GIF
+public/ppt-assets/         deck photos + seven credited Wikimedia Commons photos + footer GIF
 public/logo.svg            sun-and-leaf mark
 public/manus-routes.json   one-page route manifest
 docs/preview.jpg           README preview
@@ -97,6 +97,6 @@ plan.md / TODO.md          design decisions and acceptance checklist
 
 ## Credits
 
-Photographs come from the supplied lesson deck and from Wikimedia Commons (oak leaves, red fox, grey heron, forest mushrooms, sea otter, cattle). Every Commons photo is credited in its caption with author, licence and a link to the source file; full details are in [research-sources.md](research-sources.md). Videos are embedded from YouTube with `youtube-nocookie.com` and linked back to their channels: IGBioComplete (Core) and IGCSE Study Buddy (Extended). Typefaces are Fraunces and DM Sans via Google Fonts.
+Photographs come from the supplied lesson deck and from Wikimedia Commons (bluebell woodland, oak leaves, red fox, grey heron, forest mushrooms, sea otter, cattle). Every Commons photo is credited in its caption with author, licence and a link to the source file; full details are in [research-sources.md](research-sources.md). Videos are embedded from YouTube with `youtube-nocookie.com` and linked back to their channels: IGBioComplete (Core) and IGCSE Study Buddy (Extended). Typefaces are Fraunces and DM Sans via Google Fonts.
 
 The footer giraffe GIF was supplied by Ms. Joyce Ho. The code is released under the MIT licence. Photographs keep their own licences. Cambridge IGCSE is a trademark of Cambridge Assessment; this is an independent teaching resource, not an endorsed Cambridge product.

@@ -18,7 +18,7 @@ The lesson is deliberately more interactive than the template. Nine labs span th
 8. **Chain-length simulator** — add trophic levels and watch the energy fall below a 1,000 kJ viability threshold; a separate crops-versus-livestock lab compares one and two transfers.
 9. **Energy waterfall** — a canvas simulation releases energy packets through four trophic shelves; learners set the energy entering and transfer efficiency, and packets either pass or leave as heat, with live kJ values.
 
-Use selected photographs from the supplied PowerPoint, plus six freely licensed Wikimedia Commons photographs (oak leaves, red fox, grey heron, forest mushrooms, sea otter in kelp, cattle) to give each stage a field-guide feel. Every Commons image carries a visible author/licence/source credit. No generated images.
+Use selected photographs from the supplied PowerPoint, plus seven freely licensed Wikimedia Commons photographs (bluebell woodland hero, oak leaves, red fox, grey heron, forest mushrooms, sea otter in kelp, cattle) to give each stage a field-guide feel. Every Commons image carries a visible author/licence/source credit. No generated images.
 
 ## Project structure
 
@@ -26,7 +26,7 @@ Use selected photographs from the supplied PowerPoint, plus six freely licensed 
 - `src/content.js` — all 19 syllabus statements, explanations, examples, tips, image data and questions.
 - `src/styles.css` — design system, responsive layout, component styles and motion.
 - `src/app.js` — 26 inline SVG organism icons, card rendering, all nine labs, glossary, starters, quizzes, confetti and deep-link handling.
-- `public/ppt-assets/` — selected deck photographs, six credited Commons photographs and the user-supplied footer giraffe GIF.
+- `public/ppt-assets/` — selected deck photographs, seven credited Commons photographs and the user-supplied footer giraffe GIF.
 - `public/logo.svg` — sun-and-leaf wordmark.
 - `public/manus-routes.json` — one-page route manifest.
 - `vercel.json` — static `dist/` build.

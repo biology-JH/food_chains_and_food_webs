@@ -60,7 +60,6 @@ Source deck: `19.2Foodchainsandfoodwebs.pptx`, extracted with python-pptx; image
 
 | File | Content | Used on |
 | --- | --- | --- |
-| `hero-oak-chain.jpg` | Oak, caterpillar, blue tit and sparrowhawk | Hero |
 | `woodland.jpg` | Spruce woodland | Point 14 |
 | `rocky-shore.jpg` | Sea stars and anemones | Starter 1 and point 3 |
 | `overharvesting.jpg` | Fishing net full of fish | Point 10 |
@@ -73,10 +72,11 @@ Source deck: `19.2Foodchainsandfoodwebs.pptx`, extracted with python-pptx; image
 
 ## 4. Web images from Wikimedia Commons
 
-All are freely licensed; each is credited in a visible caption with a link to its Commons file page. Images were resized to 960 px wide and re-encoded as progressive JPEG (quality 84).
+All are freely licensed; each is credited in a visible caption with a link to its Commons file page. Images were resized to 960 px wide and re-encoded as progressive JPEG (quality 84); the hero is 1200 × 1500 px.
 
 | File | Subject | Author | Licence | Source page | Used on |
 | --- | --- | --- | --- | --- | --- |
+| `hero-bluebell-wood.jpg` | Sun-dappled bluebell woodland | Mick Garratt | CC BY-SA 2.0 | https://commons.wikimedia.org/wiki/File:Sun-Dappled_Bluebell_Wood_-_geograph.org.uk_-_8055209.jpg | Hero |
 | `oak-leaves.jpg` | Sunlit oak leaves | Bob Harvey | CC BY-SA 2.0 | https://commons.wikimedia.org/wiki/File:Sunlight_and_oak_leaves_-_geograph.org.uk_-_5887098.jpg | Point 1 |
 | `red-fox.jpg` | Red fox in woodland | caroline legg | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Woodland_Red_Fox_in_the_rain!_(50441608443).jpg | Point 2 |
 | `grey-heron.jpg` | Grey heron among reeds | Basile Morin | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Grey_heron_eating_fish_near_a_pond_of_Busan_Citizens_Park_in_South_Korea.jpg | Point 8 |
@@ -101,6 +101,7 @@ Automated Playwright suite (`qa_interactions.py`) exercised every interactive at
 - Energy pyramid: producer-energy and efficiency sliders redraw four bars; 20% badge and values correct.
 - 100 kJ budget: each stream explains its loss; fox challenge accepts 12% and offers a new question.
 - Chain-length simulator: add/reset/efficiency controls work; efficiency change resets to one level; five levels reachable at 20%.
+- Hero photo: new bluebell woodland image by Mick Garratt (CC BY-SA 2.0), 1200 × 1500 px, credited in the caption; the mobile crop is 4:4.4 and causes no overflow.
 - Energy waterfall: canvas draws four shelves and releases packets; 20% efficiency gives 100,000 → 20,000 → 4,000 → 800 kJ; badge and readout update; reset restarts at 10%; mobile canvas is 280 px tall and labels are drawn above the particles.
 - Crops-versus-livestock: 20% slider gives 20,000 kJ direct, 4,000 kJ via cattle, 5× verdict (the suite's first expectation of 4× was a test bug, corrected).
 - Both five-question quizzes: selecting the correct option each time reaches 5/5 and updates the score badge; restart works.
@@ -116,5 +117,5 @@ Automated Playwright suite (`qa_interactions.py`) exercised every interactive at
 - Fonts: Fraunces (display) and DM Sans (text) from Google Fonts, with system serif/sans fallbacks.
 - Palette: deep forest `#14342a`, paper `#f7f1e3`, sun `#d98a2b` / `#f0c05a`, coral `#b9563f` for the Extended part, sky `#2d7f83` for exam tips.
 - Motion: scroll reveals, sun rays, drifting motes, arrow pulses, bar growth, canvas energy packets and confetti; all disabled under `prefers-reduced-motion`.
-- Footer signature: user-supplied giraffe GIF at 50 pt (66.66 px) immediately before "Created by Ms. Joyce Ho" at 24 px, directly above the syllabus alignment panel.
+- Footer signature: user-supplied giraffe GIF at 50 pt (66.66 px) immediately before "Created by Ms. Joyce Ho" at 24 px, outside and directly above the dark syllabus alignment box.
 - Accessibility: skip link, landmark regions, `aria-live` feedback, keyboard-operable web nodes and sorter slots, descriptive alt text, visible focus, 44 px minimum interactive targets.
