@@ -16,4 +16,4 @@
 - [x] **Accessibility:** Skip link, landmarks, `aria-live` feedback, keyboard-operable web and sorter, descriptive alt text, visible focus, reduced-motion support.
 - [x] **Automated QA:** Playwright exercised all starters, glossary controls, eight labs, both quizzes and image loading. Functional checks pass; no application console errors. Test-expectation corrections and the YouTube compute-pressure notice are documented.
 - [x] **Documentation:** `README.md`, `plan.md`, `TODO.md`, `research-sources.md` and `serve.sh`.
-- [ ] **GitHub delivery:** Commit and push the finished site to `https://github.com/biology-JH/food_chains_and_food_webs`.
+- [x] **GitHub delivery:** Committed and pushed the finished site to `https://github.com/biology-JH/food_chains_and_food_webs` (branch `main`).
