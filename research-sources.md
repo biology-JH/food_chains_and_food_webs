@@ -101,6 +101,7 @@ Automated Playwright suite (`qa_interactions.py`) exercised every interactive at
 - Energy pyramid: producer-energy and efficiency sliders redraw four bars; 20% badge and values correct.
 - 100 kJ budget: each stream explains its loss; fox challenge accepts 12% and offers a new question.
 - Chain-length simulator: add/reset/efficiency controls work; efficiency change resets to one level; five levels reachable at 20%.
+- Hero design: gold italic title, three-stat rule, circular 19.2 badge and a layered arch frame; the mobile badge is repositioned inside the viewport and the hero has no horizontal overflow.
 - Hero photo: new bluebell woodland image by Mick Garratt (CC BY-SA 2.0), 1200 × 1500 px, credited in the caption; the mobile crop is 4:4.4 and causes no overflow.
 - Energy waterfall: canvas draws four shelves and releases packets; 20% efficiency gives 100,000 → 20,000 → 4,000 → 800 kJ; badge and readout update; reset restarts at 10%; mobile canvas is 280 px tall and labels are drawn above the particles.
 - Crops-versus-livestock: 20% slider gives 20,000 kJ direct, 4,000 kJ via cattle, 5× verdict (the suite's first expectation of 4× was a test bug, corrected).
