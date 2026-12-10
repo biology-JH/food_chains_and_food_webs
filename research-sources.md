@@ -116,5 +116,5 @@ Automated Playwright suite (`qa_interactions.py`) exercised every interactive at
 - Fonts: Fraunces (display) and DM Sans (text) from Google Fonts, with system serif/sans fallbacks.
 - Palette: deep forest `#14342a`, paper `#f7f1e3`, sun `#d98a2b` / `#f0c05a`, coral `#b9563f` for the Extended part, sky `#2d7f83` for exam tips.
 - Motion: scroll reveals, sun rays, drifting motes, arrow pulses, bar growth, canvas energy packets and confetti; all disabled under `prefers-reduced-motion`.
-- Footer signature: user-supplied giraffe GIF at 50 pt (66.66 px) above "Created by Ms. Joyce Ho" at 24 px, right-aligned at the bottom-right edge of the footer.
+- Footer signature: user-supplied giraffe GIF at 50 pt (66.66 px) immediately before "Created by Ms. Joyce Ho" at 24 px, directly above the syllabus alignment panel.
 - Accessibility: skip link, landmark regions, `aria-live` feedback, keyboard-operable web nodes and sorter slots, descriptive alt text, visible focus, 44 px minimum interactive targets.

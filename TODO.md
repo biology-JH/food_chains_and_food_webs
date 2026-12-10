@@ -10,7 +10,7 @@
 - [x] **Videos:** Two verified YouTube lessons, privacy-enhanced embeds, exact timestamps, visible chapter lists, iframe titles and direct fallbacks. Core segment 1:32–5:40; Extended segment 11:46–14:02.
 - [x] **Open responses:** One Core trophic-cascade explanation and one Extended energy-loss explanation, each with collapsible self-check guidance.
 - [x] **Visuals:** Eight photographs from the supplied deck plus six freely licensed Wikimedia Commons photographs, each credited in its caption with a source link. Two- and three-image galleries and a focused sea-otter crop were added; the footer uses the user-supplied giraffe GIF.
-- [x] **Requested refinements:** Objectives precede key terms in both parts; the Energy waterfall canvas lab was added; the footer ends with the user-supplied giraffe GIF at 50 pt above "Created by Ms. Joyce Ho" at 24 px, right-aligned.
+- [x] **Requested refinements:** Objectives precede key terms in both parts; the Energy waterfall canvas lab was added; the footer opens with the user-supplied giraffe GIF at 50 pt immediately before "Created by Ms. Joyce Ho" at 24 px, directly above the syllabus alignment panel.
 - [x] **Design quality:** Sunlit field-notebook system with Fraunces + DM Sans, forest/paper/sun palette and a coral Extended theme. Hero, cards, labs, videos, plenaries and footer share one visual language.
 - [x] **Responsive layout:** Desktop 1440 px and mobile 390 px checked. Horizontal overflow eliminated (starter grid, arrow rows, pyramid select); galleries collapse to one column; footer reflows.
 - [x] **Deep links:** Direct links such as `/#food-web-lab` re-scroll after the JavaScript-rendered cards exist, landing below the sticky navigation.
