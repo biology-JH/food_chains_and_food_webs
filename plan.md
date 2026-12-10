@@ -4,9 +4,9 @@
 
 A responsive, single-page lesson website in plain HTML, CSS and ES modules, served locally on port 3000 and built as static files for Vercel. The page follows the official Cambridge IGCSE Biology 0610 2026–2028 section 19.2 order exactly: **Core 1–14 in Part 1**, then **Supplement 15–19 in Part 2**, labelled **Extended (Supplement)**. Every numbered objective has its own card with the official statement, a concise explanation, a field-note example, an exam tip where useful, optional photographs and two or three reveal-answer checks.
 
-Each part has its own starter, learning objectives in **What / Why / How** form, a video recap, an open-response task with self-check guidance and a plenary with a five-question quiz. A 12-term English–Traditional Chinese glossary sits immediately after the Part 1 starter, laid out four columns per row (keyword, 中文, keyword, 中文), with hide-one-language self-test controls. Six extended terms are translated again beside Part 2.
+Each part has its own starter, learning objectives in **What / Why / How** form, a video recap, an open-response task with self-check guidance and a plenary with a five-question quiz. A 12-term English–Traditional Chinese glossary sits immediately after the Part 1 objectives, laid out four columns per row (keyword, 中文, keyword, 中文), with hide-one-language self-test controls. Six extended terms are translated again beside Part 2.
 
-The lesson is deliberately more interactive than the template. Eight labs span the two parts:
+The lesson is deliberately more interactive than the template. Nine labs span the two parts:
 
 1. **Chain builder** — three habitats; validates each link, rejects decomposers and non-producers, animates a model chain.
 2. **Rocky-shore simulator** — seven-node SVG web; inspect feeding links and trophic levels; overfish herring, harvest limpets or introduce invasive mussels and watch five years of population change with a written ripple explanation.
@@ -16,6 +16,7 @@ The lesson is deliberately more interactive than the template. Eight labs span t
 6. **Energy pyramid lab** — two sliders (producer energy and transfer efficiency) redraw a four-level kJ/m²/yr pyramid.
 7. **100 kJ energy budget** — click faeces, heat or new biomass to see where the energy goes; a random fox/heron/seal/sparrowhawk/crab challenge asks for percentage efficiency.
 8. **Chain-length simulator** — add trophic levels and watch the energy fall below a 1,000 kJ viability threshold; a separate crops-versus-livestock lab compares one and two transfers.
+9. **Energy waterfall** — a canvas simulation releases energy packets through four trophic shelves; learners set the energy entering and transfer efficiency, and packets either pass or leave as heat, with live kJ values.
 
 Use selected photographs from the supplied PowerPoint, plus six freely licensed Wikimedia Commons photographs (oak leaves, red fox, grey heron, forest mushrooms, sea otter in kelp, cattle) to give each stage a field-guide feel. Every Commons image carries a visible author/licence/source credit. No generated images.
 
@@ -24,8 +25,8 @@ Use selected photographs from the supplied PowerPoint, plus six freely licensed 
 - `index.html` — page structure, static sections, metadata, video embeds, open responses, plenaries and footer.
 - `src/content.js` — all 19 syllabus statements, explanations, examples, tips, image data and questions.
 - `src/styles.css` — design system, responsive layout, component styles and motion.
-- `src/app.js` — 26 inline SVG organism icons, card rendering, all eight labs, glossary, starters, quizzes, confetti and deep-link handling.
-- `public/ppt-assets/` — selected deck photographs and six credited Commons photographs.
+- `src/app.js` — 26 inline SVG organism icons, card rendering, all nine labs, glossary, starters, quizzes, confetti and deep-link handling.
+- `public/ppt-assets/` — selected deck photographs, six credited Commons photographs and the user-supplied footer giraffe GIF.
 - `public/logo.svg` — sun-and-leaf wordmark.
 - `public/manus-routes.json` — one-page route manifest.
 - `vercel.json` — static `dist/` build.

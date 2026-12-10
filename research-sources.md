@@ -84,11 +84,11 @@ All are freely licensed; each is credited in a visible caption with a link to it
 | `sea-otter-kelp.jpg` | Sea otter floating in kelp | Robert Schwemmer / NOAA | Public domain | https://commons.wikimedia.org/wiki/File:Sea_otter_kelp_forest_Chumash_Heritage_National_Marine_Sanctuary.PNG | Point 10 |
 | `cattle-pasture.jpg` | Cattle grazing on pasture | Quintin Soloviev | CC0 | https://commons.wikimedia.org/wiki/File:Grazing_cattle_on_a_pasture_in_eastern_New_Mexico.jpg | Point 19 |
 
-The sea otter image was given `object-position: 38% 70%` so the animal stays in frame when the gallery crops it to a landscape tile. Two-image galleries use a dedicated two-column layout; three-image galleries use three columns; all collapse to one column below 640 px.
+`joyce-giraffe.gif` is the user-supplied giraffe animation used only in the footer signature; no external licence is claimed. The sea otter image was given `object-position: 38% 70%` so the animal stays in frame when the gallery crops it to a landscape tile. Two-image galleries use a dedicated two-column layout; three-image galleries use three columns; all collapse to one column below 640 px.
 
 ## 5. Interaction and layout QA
 
-Automated Playwright suite (`qa_interactions.py`) exercised every interactive at 1440 × 1000 and 390 × 844. **Final run: 46 of 46 checks passed.**
+Automated Playwright suite (`qa_interactions.py`) exercised every interactive at 1440 × 1000 and 390 × 844. **Final run: 46 of 46 checks passed.** The energy waterfall was added after that suite and verified with dedicated Playwright checks.
 
 - 19 cards: 14 Core + 5 Extended, syllabus labels `19.2.1`–`19.2.19` in order.
 - 24 glossary cells (12 terms × English + 繁體中文); hide-Chinese, hide-English, reveal-on-tap and reset all work. Hide Chinese masks the 12 Chinese cells (the suite's first expectation of 6 was a test bug, corrected).
@@ -101,6 +101,7 @@ Automated Playwright suite (`qa_interactions.py`) exercised every interactive at
 - Energy pyramid: producer-energy and efficiency sliders redraw four bars; 20% badge and values correct.
 - 100 kJ budget: each stream explains its loss; fox challenge accepts 12% and offers a new question.
 - Chain-length simulator: add/reset/efficiency controls work; efficiency change resets to one level; five levels reachable at 20%.
+- Energy waterfall: canvas draws four shelves and releases packets; 20% efficiency gives 100,000 → 20,000 → 4,000 → 800 kJ; badge and readout update; reset restarts at 10%; mobile canvas is 280 px tall and labels are drawn above the particles.
 - Crops-versus-livestock: 20% slider gives 20,000 kJ direct, 4,000 kJ via cattle, 5× verdict (the suite's first expectation of 4× was a test bug, corrected).
 - Both five-question quizzes: selecting the correct option each time reaches 5/5 and updates the score badge; restart works.
 - All images load after scrolling; no application console errors. The only console message is Chromium's own "Permissions policy violation: compute-pressure", emitted by the YouTube embed, not by lesson code.
@@ -114,5 +115,6 @@ Automated Playwright suite (`qa_interactions.py`) exercised every interactive at
 - `serve.sh` creates the local `ppt-assets` symlink (ignored by git, matching the template) and starts Python's HTTP server on port 3000.
 - Fonts: Fraunces (display) and DM Sans (text) from Google Fonts, with system serif/sans fallbacks.
 - Palette: deep forest `#14342a`, paper `#f7f1e3`, sun `#d98a2b` / `#f0c05a`, coral `#b9563f` for the Extended part, sky `#2d7f83` for exam tips.
-- Motion: scroll reveals, sun rays, drifting motes, arrow pulses, bar growth and confetti; all disabled under `prefers-reduced-motion`.
+- Motion: scroll reveals, sun rays, drifting motes, arrow pulses, bar growth, canvas energy packets and confetti; all disabled under `prefers-reduced-motion`.
+- Footer signature: user-supplied giraffe GIF at 50 pt (66.66 px) above "Created by Ms. Joyce Ho" at 24 px, right-aligned at the bottom-right edge of the footer.
 - Accessibility: skip link, landmark regions, `aria-live` feedback, keyboard-operable web nodes and sorter slots, descriptive alt text, visible focus, 44 px minimum interactive targets.

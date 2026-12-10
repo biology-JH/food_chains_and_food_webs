@@ -8,9 +8,9 @@ An interactive, single-page lesson for **Cambridge IGCSE Biology 0610, section 1
 
 The lesson is split into two parallel journeys. **Part 1** builds the Core ideas: one chain, then a web, then a pyramid. **Part 2** follows the energy: pyramids of energy, transfer efficiency, short chains and the crop-versus-livestock trade-off. Every syllabus card quotes the official Cambridge wording, is tagged **Core** or **Extended (Supplement)**, and ends with two or three reveal-answer checks.
 
-Each part opens with a starter and **What / Why / How** objectives, and closes with discussion prompts and a scored five-question plenary. A 12-term English–Traditional Chinese glossary sits after the Part 1 starter, with hide-one-language self-test controls; six extended terms are translated again in Part 2. Two privacy-enhanced YouTube recaps are cued to the exact segments that teach the syllabus, and two open-response tasks include collapsible self-check guidance.
+Each part opens with a starter and **What / Why / How** objectives before its key terms, and closes with discussion prompts and a scored five-question plenary. A 12-term English–Traditional Chinese glossary sits after the Part 1 objectives, with hide-one-language self-test controls; six extended terms are translated again in Part 2. Two privacy-enhanced YouTube recaps are cued to the exact segments that teach the syllabus, and two open-response tasks include collapsible self-check guidance.
 
-## Eight interactive labs
+## Nine interactive labs
 
 | Lab | Syllabus focus | What learners do |
 | --- | --- | --- |
@@ -22,6 +22,7 @@ Each part opens with a starter and **What / Why / How** objectives, and closes w
 | Energy pyramid lab | Extended 15–17 | Move producer-energy and efficiency sliders and watch a four-level kJ/m²/yr pyramid redraw. |
 | 100 kJ energy budget | Extended 17–18 | Click faeces, heat and new biomass to see where energy is lost; calculate efficiency in a random animal challenge. |
 | Chain-length simulator | Extended 18 | Add trophic levels and watch the available energy fall below the 1,000 kJ viability threshold. |
+| Energy waterfall | Extended 17–18 | Release a shower of energy packets through four trophic shelves; set the energy entering and the transfer efficiency and watch the kJ at each level fall. |
 
 A separate **land-use showdown** compares crop → human with crop → cattle → human at any transfer efficiency from 5% to 20%.
 
@@ -82,9 +83,9 @@ The build copies `index.html`, the three source files, the logo, the route manif
 ```text
 index.html                 page structure and static sections
 src/content.js             all 19 syllabus points, examples, images and questions
-src/app.js                 icons, card rendering, eight labs, quizzes and motion
+src/app.js                 icons, card rendering, nine labs, quizzes and motion
 src/styles.css             field-notebook design system and responsive rules
-public/ppt-assets/         deck photographs + six credited Wikimedia Commons photos
+public/ppt-assets/         deck photos + six credited Wikimedia Commons photos + footer GIF
 public/logo.svg            sun-and-leaf mark
 public/manus-routes.json   one-page route manifest
 docs/preview.jpg           README preview
@@ -98,4 +99,4 @@ plan.md / TODO.md          design decisions and acceptance checklist
 
 Photographs come from the supplied lesson deck and from Wikimedia Commons (oak leaves, red fox, grey heron, forest mushrooms, sea otter, cattle). Every Commons photo is credited in its caption with author, licence and a link to the source file; full details are in [research-sources.md](research-sources.md). Videos are embedded from YouTube with `youtube-nocookie.com` and linked back to their channels: IGBioComplete (Core) and IGCSE Study Buddy (Extended). Typefaces are Fraunces and DM Sans via Google Fonts.
 
-The code is released under the MIT licence. Photographs keep their own licences. Cambridge IGCSE is a trademark of Cambridge Assessment; this is an independent teaching resource, not an endorsed Cambridge product.
+The footer giraffe GIF was supplied by Ms. Joyce Ho. The code is released under the MIT licence. Photographs keep their own licences. Cambridge IGCSE is a trademark of Cambridge Assessment; this is an independent teaching resource, not an endorsed Cambridge product.

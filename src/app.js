@@ -1304,6 +1304,270 @@ function initQuiz(containerId, scoreId, questions) {
   render();
 }
 
+/* ============================================================ ENERGY WATERFALL */
+function initWaterfall() {
+  const canvas = document.getElementById('waterfall-canvas');
+  const badge = document.getElementById('waterfall-badge');
+  const energy = document.getElementById('waterfall-energy');
+  const efficiency = document.getElementById('waterfall-efficiency');
+  const energyOut = document.getElementById('waterfall-energy-out');
+  const effOut = document.getElementById('waterfall-efficiency-out');
+  const readout = document.getElementById('waterfall-readout');
+  const releaseBtn = document.getElementById('waterfall-release');
+  const resetBtn = document.getElementById('waterfall-reset');
+  if (!canvas) return;
+  const ctx = canvas.getContext('2d');
+  const labels = ['Producers', 'Primary', 'Secondary', 'Tertiary'];
+  const colors = ['#7fbf6a', '#f0c05a', '#e08a4a', '#d9603b'];
+  let W = 1000;
+  let H = 380;
+  let particles = [];
+  let running = false;
+  let visible = true;
+  let started = false;
+  let values = [100000, 10000, 1000, 100];
+
+  const shelfY = () => [H * 0.22, H * 0.42, H * 0.62, H * 0.82];
+
+  function resize() {
+    const rect = canvas.getBoundingClientRect();
+    if (!rect.width) return;
+    W = rect.width;
+    H = rect.height;
+    const dpr = Math.min(2, window.devicePixelRatio || 1);
+    canvas.width = Math.round(W * dpr);
+    canvas.height = Math.round(H * dpr);
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    draw();
+  }
+
+  function update() {
+    const start = Math.pow(10, Number(energy.value));
+    const share = Number(efficiency.value) / 100;
+    values = [start, start * share, start * share * share, start * share * share * share];
+    energyOut.textContent = `${fmt(Math.round(start))} kJ`;
+    effOut.textContent = `${Math.round(share * 100)}%`;
+    badge.textContent = `${Math.round(share * 100)}% transfer`;
+    readout.innerHTML = `Producers hold <strong>${fmt(Math.round(values[0]))} kJ</strong>. At ${Math.round(
+      share * 100
+    )}% transfer, primary consumers receive <strong>${fmt(Math.round(values[1]))} kJ</strong>, secondary consumers <strong>${fmt(
+      Math.round(values[2])
+    )} kJ</strong>, and tertiary consumers <strong>${fmt(
+      Math.round(values[3])
+    )} kJ</strong>. The rest leaves each level as heat, faeces or uneaten material.`;
+  }
+
+  function spawnBurst(count = 70) {
+    const share = Number(efficiency.value) / 100;
+    for (let i = 0; i < count; i += 1) {
+      particles.push({
+        x: W * (0.12 + Math.random() * 0.84),
+        y: -Math.random() * H * 0.1,
+        vy: 2.2 + Math.random() * 1.6,
+        vx: 0,
+        level: 0,
+        mode: 'fall',
+        pause: 0,
+        life: 1,
+        size: 1.6 + Math.random() * 2.2,
+        hero: false,
+        share
+      });
+    }
+    // One guaranteed packet keeps the full cascade visible even at low efficiency.
+    particles.push({
+      x: W * 0.5,
+      y: -10,
+      vy: 2.6,
+      vx: 0,
+      level: 0,
+      mode: 'fall',
+      pause: 0,
+      life: 1,
+      size: 4.2,
+      hero: true,
+      share: 1
+    });
+  }
+
+  function step() {
+    const ys = shelfY();
+    particles.forEach((p) => {
+      if (p.mode === 'heat') {
+        p.x += p.vx;
+        p.y += p.vy;
+        p.life -= 0.012;
+        return;
+      }
+      if (p.mode === 'settled') {
+        p.life -= 0.008;
+        return;
+      }
+      if (p.pause > 0) {
+        p.pause -= 1;
+        return;
+      }
+      p.y += p.vy;
+      if (p.level < 4 && p.y >= ys[p.level]) {
+        p.y = ys[p.level];
+        if (p.level === 3) {
+          p.mode = 'settled';
+          p.life = 1.2;
+        } else if (p.hero || Math.random() < p.share) {
+          p.level += 1;
+          p.pause = 6;
+        } else {
+          p.mode = 'heat';
+          p.vy = -(0.35 + Math.random() * 0.7);
+          p.vx = (Math.random() - 0.5) * 1.4;
+          p.life = 1;
+        }
+      }
+    });
+    particles = particles.filter(
+      (p) =>
+        (p.mode === 'heat' && p.life > 0 && p.y > 0) ||
+        (p.mode === 'settled' && p.life > 0) ||
+        (p.mode === 'fall' && p.y < H + 20)
+    );
+  }
+
+  function draw() {
+    ctx.clearRect(0, 0, W, H);
+    const bg = ctx.createLinearGradient(0, 0, 0, H);
+    bg.addColorStop(0, '#0c241c');
+    bg.addColorStop(1, '#173f30');
+    ctx.fillStyle = bg;
+    ctx.fillRect(0, 0, W, H);
+
+    const sunX = W * 0.06;
+    const sunY = H * 0.07;
+    const sunR = Math.max(12, H * 0.05);
+    const glow = ctx.createRadialGradient(sunX, sunY, sunR * 0.2, sunX, sunY, sunR * 2.2);
+    glow.addColorStop(0, 'rgba(240,192,90,0.5)');
+    glow.addColorStop(1, 'rgba(240,192,90,0)');
+    ctx.fillStyle = glow;
+    ctx.beginPath();
+    ctx.arc(sunX, sunY, sunR * 2.2, 0, Math.PI * 2);
+    ctx.fill();
+    ctx.fillStyle = '#f0c05a';
+    ctx.beginPath();
+    ctx.arc(sunX, sunY, sunR, 0, Math.PI * 2);
+    ctx.fill();
+
+    const ys = shelfY();
+    const fontSize = Math.max(11, Math.min(15, W * 0.015));
+    ys.forEach((y, i) => {
+      const line = ctx.createLinearGradient(0, 0, W, 0);
+      line.addColorStop(0, `${colors[i]}99`);
+      line.addColorStop(0.7, `${colors[i]}33`);
+      line.addColorStop(1, 'transparent');
+      ctx.strokeStyle = line;
+      ctx.lineWidth = 2;
+      ctx.beginPath();
+      ctx.moveTo(W * 0.04, y);
+      ctx.lineTo(W * 0.96, y);
+      ctx.stroke();
+    });
+
+    particles.forEach((p) => {
+      const alpha = p.mode === 'fall' ? 1 : Math.max(0, p.life);
+      ctx.globalAlpha = alpha;
+      ctx.fillStyle = p.mode === 'heat' ? '#e07a4a' : p.mode === 'settled' ? colors[p.level] : p.hero ? '#fff3cf' : '#f0c05a';
+      ctx.beginPath();
+      ctx.arc(p.x, p.y, p.size * (p.hero ? 1.3 : 1), 0, Math.PI * 2);
+      ctx.fill();
+      if (p.hero) {
+        ctx.globalAlpha = 0.35 * alpha;
+        ctx.beginPath();
+        ctx.arc(p.x, p.y, p.size * 3, 0, Math.PI * 2);
+        ctx.fill();
+      }
+    });
+    ctx.globalAlpha = 1;
+    ctx.textBaseline = 'middle';
+    ctx.shadowColor = 'rgba(12, 36, 28, 0.95)';
+    ctx.shadowBlur = 5;
+    ys.forEach((y, i) => {
+      ctx.font = `600 ${fontSize}px "DM Sans", sans-serif`;
+      ctx.fillStyle = colors[i];
+      ctx.textAlign = 'left';
+      ctx.fillText(labels[i], i === 0 ? W * 0.12 : W * 0.045, y - 14);
+      ctx.textAlign = 'right';
+      ctx.fillStyle = '#e8f1df';
+      ctx.fillText(`${fmt(Math.round(values[i]))} kJ`, W * 0.955, y - 14);
+    });
+    ctx.shadowBlur = 0;
+  }
+
+  function loop() {
+    if (!visible) {
+      running = false;
+      return;
+    }
+    step();
+    draw();
+    requestAnimationFrame(loop);
+  }
+
+  function start() {
+    if (running || reduceMotion()) {
+      draw();
+      return;
+    }
+    running = true;
+    requestAnimationFrame(loop);
+  }
+
+  function burst() {
+    spawnBurst();
+    update();
+    start();
+  }
+
+  energy.addEventListener('input', () => {
+    update();
+    if (reduceMotion()) draw();
+  });
+  efficiency.addEventListener('input', () => {
+    update();
+    if (reduceMotion()) draw();
+  });
+  releaseBtn.addEventListener('click', burst);
+  resetBtn.addEventListener('click', () => {
+    energy.value = '5';
+    efficiency.value = '10';
+    particles = [];
+    update();
+    draw();
+    if (!reduceMotion()) burst();
+  });
+
+  if ('ResizeObserver' in window) new ResizeObserver(resize).observe(canvas);
+  else window.addEventListener('resize', resize);
+
+  if ('IntersectionObserver' in window) {
+    new IntersectionObserver(
+      (entries) => {
+        visible = entries[0].isIntersecting;
+        if (visible && !started) {
+          started = true;
+          setTimeout(burst, 350);
+        } else if (visible) {
+          start();
+        }
+      },
+      { threshold: 0.15 }
+    ).observe(canvas);
+  } else {
+    started = true;
+    setTimeout(burst, 350);
+  }
+
+  update();
+  resize();
+}
+
 /* ============================================================ INIT */
 initStarter();
 initGlossary();
@@ -1315,6 +1579,7 @@ initMatchGame();
 initEnergyLab();
 initBudgetLab();
 initLengthLab();
+initWaterfall();
 initCropsLab();
 initQuiz('quiz-core', 'quiz-core-score', coreQuiz);
 initQuiz('quiz-extended', 'quiz-extended-score', extendedQuiz);
