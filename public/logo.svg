@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" role="img" aria-label="Sun and leaf food chain mark">
+  <rect width="160" height="160" rx="36" fill="#14342a"/>
+  <circle cx="62" cy="58" r="21" fill="#f0c05a"/>
+  <g stroke="#f0c05a" stroke-width="5" stroke-linecap="round">
+    <path d="M62 23v9M62 84v9M27 58h9M88 58h9M38 34l6 6M80 76l6 6M86 34l-6 6M44 76l-6 6"/>
+  </g>
+  <path d="M66 70c0 22 14 38 38 38 0-22-14-38-38-38z" fill="#7fbf6a"/>
+  <path d="M70 74c8 8 20 20 30 30" stroke="#14342a" stroke-width="4" fill="none" stroke-linecap="round"/>
+  <path d="M112 106c12 0 20 8 20 20" stroke="#f8f4e7" stroke-width="5" fill="none" stroke-linecap="round"/>
+  <path d="M126 120l6 6 8-12" stroke="#f8f4e7" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

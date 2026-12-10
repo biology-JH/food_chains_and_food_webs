@@ -1,0 +1,15 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "buildCommand": "mkdir -p dist/src dist/ppt-assets && cp index.html dist/index.html && cp src/styles.css src/app.js src/content.js dist/src/ && cp public/manus-routes.json dist/manus-routes.json && cp public/logo.svg dist/logo.svg && cp public/ppt-assets/* dist/ppt-assets/",
+  "outputDirectory": "dist",
+  "headers": [
+    {
+      "source": "/src/(.*)",
+      "headers": [{ "key": "Cache-Control", "value": "no-cache" }]
+    },
+    {
+      "source": "/ppt-assets/(.*)",
+      "headers": [{ "key": "Cache-Control", "value": "no-cache" }]
+    }
+  ]
+}

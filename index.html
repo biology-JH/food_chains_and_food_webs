@@ -1,0 +1,757 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#14342a" />
+    <meta
+      name="description"
+      content="An interactive Cambridge IGCSE Biology 0610 lesson on food chains and food webs: Core objectives 1–14 and Extended objectives 15–19, with simulations, animations, bilingual key terms and videos."
+    />
+    <title>Food Chains &amp; Food Webs | Biology 19.2</title>
+    <link rel="icon" href="/logo.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="/src/styles.css?v=20261210b" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to the lesson</a>
+
+    <header class="hero" id="top">
+      <div class="hero-atmosphere" aria-hidden="true">
+        <div class="sun-disc"></div>
+        <div class="sun-rays"></div>
+        <span class="mote mote-1"></span>
+        <span class="mote mote-2"></span>
+        <span class="mote mote-3"></span>
+        <span class="mote mote-4"></span>
+        <span class="mote mote-5"></span>
+        <span class="mote mote-6"></span>
+        <span class="mote mote-7"></span>
+        <span class="mote mote-8"></span>
+      </div>
+
+      <div class="hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow">BIOLOGY 19.2 · CAMBRIDGE IGCSE 0610</p>
+          <h1>Food chains<br />&amp; food webs</h1>
+          <p class="hero-lede">
+            Follow the energy from a sunlit leaf to a soaring hawk — then pull one strand of the web and watch the
+            whole habitat respond.
+          </p>
+          <div class="hero-meta">
+            <span><strong>19</strong> syllabus points</span>
+            <span><strong>14</strong> Core</span>
+            <span><strong>5</strong> Extended</span>
+          </div>
+          <div class="hero-actions">
+            <a class="button button-sun" href="#part-one">
+              Start the lesson
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg>
+            </a>
+            <a class="button button-ghost" href="#food-web-lab">Open the food web lab</a>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <figure class="hero-frame">
+            <img
+              src="/ppt-assets/hero-oak-chain.jpg"
+              alt="A blue tit on an oak branch beside a caterpillar, with a sparrowhawk flying above a wooded river valley"
+            />
+            <figcaption>One oak leaf feeds a caterpillar, a blue tit — and the hawk above.</figcaption>
+          </figure>
+          <div class="hero-chain" aria-hidden="true">
+            <span>Oak</span><i></i><span>Caterpillar</span><i></i><span>Blue tit</span><i></i><span>Sparrowhawk</span>
+          </div>
+        </div>
+      </div>
+
+      <p class="hero-scroll">
+        <span>Scroll to trace the energy</span>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v16M6 14l6 6 6-6" /></svg>
+      </p>
+    </header>
+
+    <nav class="jump-nav" aria-label="Lesson navigation">
+      <a href="#part-one">Part 1 · Core</a>
+      <a href="#key-terms">Key terms</a>
+      <a href="#chain-lab">Chain lab</a>
+      <a href="#food-web-lab">Food web lab</a>
+      <a href="#pyramid-lab">Pyramids</a>
+      <a href="#part-two">Part 2 · Extended</a>
+      <a href="#core-video">Videos</a>
+      <a href="#plenary-one">Plenary</a>
+    </nav>
+
+    <main id="main">
+      <!-- ============================= PART 1 ============================= -->
+      <section class="lesson-part" id="part-one" aria-labelledby="part-one-title">
+        <header class="part-heading">
+          <p class="eyebrow">PART 1 · CORE OBJECTIVES 1–14</p>
+          <h2 id="part-one-title">Build the web, one link at a time</h2>
+          <p>Start with a single chain, widen it into a web, then stack the levels into a pyramid.</p>
+          <div class="part-stats">
+            <span>14 Core points</span>
+            <span>4 interactive labs</span>
+            <span>1 video recap</span>
+          </div>
+        </header>
+
+        <!-- STARTER -->
+        <section class="starter panel" aria-labelledby="starter-one-title">
+          <div class="starter-copy">
+            <p class="section-kicker">STARTER · WHICH WAY DOES THE ENERGY GO?</p>
+            <h3 id="starter-one-title">Point the arrow</h3>
+            <p>
+              Three quick decisions. For each pair, tap the arrow that shows how energy moves. There is a pattern — see
+              if you can spot it before the third round.
+            </p>
+            <div id="starter-game" class="starter-game" aria-live="polite"></div>
+          </div>
+          <figure class="photo-card starter-photo">
+            <img
+              src="/ppt-assets/rocky-shore.jpg"
+              alt="Sea stars and sea anemones crowded on a rocky shore at low tide"
+              loading="lazy"
+            />
+            <figcaption>A rocky shore is a crowded web: every surface is food or shelter.</figcaption>
+          </figure>
+        </section>
+
+        <!-- KEY TERMS -->
+        <section class="glossary" id="key-terms" aria-labelledby="glossary-title">
+          <div class="glossary-head">
+            <div>
+              <p class="section-kicker">THE LANGUAGE OF THE WEB</p>
+              <h3 id="glossary-title">12 key terms · English + 繁體中文</h3>
+              <p class="glossary-intro">
+                Read across each row: English, Traditional Chinese, English, Traditional Chinese. Use the self-test
+                buttons to hide one language, then tap any hidden cell to reveal it.
+              </p>
+            </div>
+            <div class="glossary-tools" role="group" aria-label="Glossary self-test controls">
+              <button type="button" class="chip-button" data-mask="zh" aria-pressed="false">Hide 中文</button>
+              <button type="button" class="chip-button" data-mask="en" aria-pressed="false">Hide English</button>
+              <button type="button" class="chip-button chip-reset" data-mask="reset">Show all</button>
+            </div>
+          </div>
+          <div class="glossary-scroll" tabindex="0" aria-label="Scrollable four-column key-term table">
+            <table>
+              <thead>
+                <tr><th>Keyword</th><th>繁體中文</th><th>Keyword</th><th>繁體中文</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>Producer</td><td lang="zh-Hant">生產者</td><td>Consumer</td><td lang="zh-Hant">消費者</td></tr>
+                <tr><td>Herbivore</td><td lang="zh-Hant">草食動物</td><td>Carnivore</td><td lang="zh-Hant">肉食動物</td></tr>
+                <tr><td>Omnivore</td><td lang="zh-Hant">雜食動物</td><td>Decomposer</td><td lang="zh-Hant">分解者</td></tr>
+                <tr><td>Food chain</td><td lang="zh-Hant">食物鏈</td><td>Food web</td><td lang="zh-Hant">食物網</td></tr>
+                <tr><td>Trophic level</td><td lang="zh-Hant">營養級</td><td>Biomass</td><td lang="zh-Hant">生物量</td></tr>
+                <tr><td>Pyramid of numbers</td><td lang="zh-Hant">數量金字塔</td><td>Pyramid of biomass</td><td lang="zh-Hant">生物量金字塔</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="glossary-note">
+            Extended terms appear again beside their objectives: pyramid of energy 能量金字塔 · energy transfer 能量傳遞 ·
+            trophic efficiency 能量傳遞效率 · respiration 呼吸作用 · heat loss 熱量散失 · livestock 家畜.
+          </p>
+        </section>
+
+        <!-- OBJECTIVES -->
+        <section class="objectives panel" aria-labelledby="objectives-one-title">
+          <div class="objectives-head">
+            <p class="section-kicker">LEARNING OBJECTIVES · CORE 1–14</p>
+            <h3 id="objectives-one-title">What · Why · How</h3>
+          </div>
+          <div class="objective-triad">
+            <div>
+              <span class="triad-number">01</span>
+              <h4>What</h4>
+              <p>Describe food chains and food webs, name the feeding groups, and read trophic levels and ecological pyramids.</p>
+            </div>
+            <div>
+              <span class="triad-number">02</span>
+              <h4>Why</h4>
+              <p>Explain how energy moves through a habitat, and predict how overharvesting or a foreign species can change a web.</p>
+            </div>
+            <div>
+              <span class="triad-number">03</span>
+              <h4>How</h4>
+              <p>Build and interpret chains and webs, draw pyramids to scale, and use evidence from diagrams to support a prediction.</p>
+            </div>
+          </div>
+        </section>
+
+        <div class="journey">
+          <div class="stage-heading">
+            <span class="stage-badge">Stage 1</span>
+            <div>
+              <p class="section-kicker">CORE 1–2 · THE CHAIN</p>
+              <h3>Energy takes a one-way path</h3>
+            </div>
+          </div>
+          <div id="core-group-1" class="point-list" aria-label="Core syllabus points 1 and 2"></div>
+
+          <!-- CHAIN LAB -->
+          <section class="lab lab-chain" id="chain-lab" aria-labelledby="chain-lab-title">
+            <div class="lab-head">
+              <div>
+                <p class="section-kicker">INTERACTIVE LAB 01 · CORE 1–2</p>
+                <h3 id="chain-lab-title">Chain builder</h3>
+                <p>
+                  Pick a habitat, then tap organisms in the order energy flows. Each choice must be able to eat the one
+                  before it. Build a chain with four trophic levels to fill the energy bar.
+                </p>
+              </div>
+              <span class="lab-badge" id="chain-lab-badge">Level 0 / 4</span>
+            </div>
+            <div class="lab-tabs" role="tablist" aria-label="Choose a habitat">
+              <button type="button" role="tab" class="lab-tab is-active" data-habitat="woodland" aria-selected="true">Woodland</button>
+              <button type="button" role="tab" class="lab-tab" data-habitat="shore" aria-selected="false">Rocky shore</button>
+              <button type="button" role="tab" class="lab-tab" data-habitat="pond" aria-selected="false">Pond</button>
+            </div>
+            <div id="chain-lab-board" class="chain-board" aria-live="polite"></div>
+            <div id="chain-lab-pool" class="organism-pool" aria-label="Organisms you can add"></div>
+            <div class="lab-actions">
+              <button type="button" class="button button-leaf" id="chain-undo">Undo</button>
+              <button type="button" class="button button-quiet" id="chain-clear">Clear</button>
+              <button type="button" class="button button-quiet" id="chain-suggest">Show me one</button>
+            </div>
+            <p class="lab-feedback" id="chain-feedback">Start with a producer — the organism that captures energy first.</p>
+          </section>
+
+          <div class="stage-heading">
+            <span class="stage-badge">Stage 2</span>
+            <div>
+              <p class="section-kicker">CORE 3–10 · THE WEB</p>
+              <h3>Many chains, woven together</h3>
+            </div>
+          </div>
+          <div id="core-group-2" class="point-list" aria-label="Core syllabus points 3 to 10"></div>
+
+          <!-- FOOD WEB LAB -->
+          <section class="lab lab-web" id="food-web-lab" aria-labelledby="food-web-lab-title">
+            <div class="lab-head">
+              <div>
+                <p class="section-kicker">INTERACTIVE LAB 02 · CORE 3, 10, 14</p>
+                <h3 id="food-web-lab-title">Rocky shore simulator</h3>
+                <p>
+                  This is a simplified rocky-shore web. Tap any organism to see what it eats and what eats it. Then
+                  choose a disturbance and run five years to watch the ripple travel through the web.
+                </p>
+              </div>
+              <button type="button" class="toggle-button" id="web-level-toggle" aria-pressed="false">
+                <span class="toggle-dot"></span> Show trophic levels
+              </button>
+            </div>
+
+            <div class="web-layout">
+              <div class="web-canvas" id="web-canvas" tabindex="0" aria-label="Interactive rocky shore food web"></div>
+              <aside class="web-info" id="web-info" aria-live="polite">
+                <p class="web-info-kicker">TAP AN ORGANISM</p>
+                <h4>Who eats whom?</h4>
+                <p>Select a node in the web to inspect its feeding links and trophic levels.</p>
+              </aside>
+            </div>
+
+            <div class="web-controls" role="group" aria-label="Disturbance scenarios">
+              <button type="button" class="button button-coral" data-scenario="herring">Overfish herring</button>
+              <button type="button" class="button button-coral" data-scenario="limpet">Harvest limpets</button>
+              <button type="button" class="button button-coral" data-scenario="mussel">Introduce invasive mussels</button>
+              <button type="button" class="button button-quiet" data-scenario="reset">Reset the web</button>
+            </div>
+
+            <div class="web-status" id="web-status" aria-live="polite">
+              <span class="web-year">Year 0</span>
+              <p>All populations are at their starting level. Choose a disturbance to begin.</p>
+            </div>
+            <div class="web-bars" id="web-bars" aria-label="Population sizes"></div>
+            <div class="ripple" id="web-ripple" aria-live="polite"></div>
+          </section>
+
+          <div class="stage-heading">
+            <span class="stage-badge">Stage 3</span>
+            <div>
+              <p class="section-kicker">CORE 11–12 · THE PYRAMID</p>
+              <h3>Stack the levels, compare the shapes</h3>
+            </div>
+          </div>
+          <div id="core-group-3" class="point-list" aria-label="Core syllabus points 11 and 12"></div>
+
+          <!-- PYRAMID LAB -->
+          <section class="lab lab-pyramid" id="pyramid-lab" aria-labelledby="pyramid-lab-title">
+            <div class="lab-head">
+              <div>
+                <p class="section-kicker">INTERACTIVE LAB 03 · CORE 11–12</p>
+                <h3 id="pyramid-lab-title">Pyramid workshop</h3>
+                <p>
+                  Switch between a pyramid of numbers and a pyramid of biomass. Bar widths are drawn to scale (with a
+                  minimum width for the tiniest bars so they stay visible). Watch what happens when one oak tree
+                  supports a whole colony of insects.
+                </p>
+              </div>
+              <div class="segmented" role="group" aria-label="Pyramid type">
+                <button type="button" class="seg-button is-active" data-pyramid="numbers">Numbers</button>
+                <button type="button" class="seg-button" data-pyramid="biomass">Biomass</button>
+              </div>
+            </div>
+            <div class="pyramid-controls">
+              <label for="pyramid-example">Example</label>
+              <select id="pyramid-example">
+                <option value="woodland-numbers">Oak woodland · 1 tree, 300 caterpillars, 30 blue tits, 3 hawks</option>
+                <option value="grassland-numbers">Grassland · 10,000 grass plants, 1,000 grasshoppers, 100 frogs, 10 snakes, 1 hawk</option>
+              </select>
+            </div>
+            <div class="pyramid-stage" id="pyramid-stage" aria-live="polite"></div>
+            <div class="pyramid-note" id="pyramid-note"></div>
+          </section>
+
+          <div class="stage-heading">
+            <span class="stage-badge">Stage 4</span>
+            <div>
+              <p class="section-kicker">CORE 13–14 · THE LEVELS</p>
+              <h3>Name the position</h3>
+            </div>
+          </div>
+          <div id="core-group-4" class="point-list" aria-label="Core syllabus points 13 and 14"></div>
+
+          <!-- TROPHIC SORTER -->
+          <section class="lab lab-sorter" id="trophic-lab" aria-labelledby="trophic-lab-title">
+            <div class="lab-head">
+              <div>
+                <p class="section-kicker">INTERACTIVE LAB 04 · CORE 13–14</p>
+                <h3 id="trophic-lab-title">Trophic level sorter</h3>
+                <p>
+                  This grassland chain has five trophic levels. Tap an organism, then tap the level where it belongs.
+                  Correct placements lock in place; wrong ones bounce back.
+                </p>
+              </div>
+              <span class="lab-badge" id="trophic-badge">0 / 5 placed</span>
+            </div>
+            <div class="sorter-chips" id="sorter-chips" aria-label="Organisms to place"></div>
+            <div class="sorter-ladder" id="sorter-ladder"></div>
+            <p class="lab-feedback" id="sorter-feedback">Start at the bottom: which organism captures sunlight?</p>
+          </section>
+        </div>
+
+        <!-- CORE VIDEO -->
+        <section class="video-panel" id="core-video" aria-labelledby="core-video-title">
+          <div class="video-copy">
+            <p class="section-kicker">VIDEO RECAP · CORE 1–14</p>
+            <h3 id="core-video-title">From sunlight to top predator</h3>
+            <p>
+              This Cambridge IGCSE Biology 19.1–19.2 walkthrough is cued to <strong>1:32–5:40</strong>, covering food
+              chains, food webs, human impacts and pyramids of numbers and biomass. The full video is 7:18.
+            </p>
+            <ul class="video-marks">
+              <li><span>1:32</span> Food chains, producers and consumers</li>
+              <li><span>3:07</span> Food webs and trophic levels</li>
+              <li><span>3:58</span> Human impacts on webs</li>
+              <li><span>4:37</span> Pyramids of numbers and biomass</li>
+            </ul>
+            <p>
+              <a href="https://www.youtube.com/watch?v=J703iKSQ3y8&amp;t=92s" target="_blank" rel="noreferrer"
+                >Open the full video · IGBioComplete</a
+              >
+            </p>
+          </div>
+          <div class="video-frame">
+            <iframe
+              src="https://www.youtube-nocookie.com/embed/J703iKSQ3y8?start=92&amp;end=340&amp;rel=0"
+              title="Cambridge IGCSE Biology 19.1–19.2: food chains and food webs, Core recap"
+              loading="lazy"
+              referrerpolicy="strict-origin-when-cross-origin"
+              allow="accelerometer; encrypted-media; picture-in-picture; web-share"
+              allowfullscreen
+            ></iframe>
+          </div>
+        </section>
+
+        <!-- CORE OPEN RESPONSE -->
+        <section class="response-panel" aria-labelledby="open-core-title">
+          <p class="section-kicker">OPEN-ENDED PRACTICE · CORE</p>
+          <h3 id="open-core-title">Predict the ripple</h3>
+          <article class="open-response">
+            <h4>A predator disappears from the web</h4>
+            <p>
+              In a rocky-shore web, sea otters eat sea urchins, and sea urchins eat kelp. A fishing programme removes
+              most of the sea otters. Predict what happens to the urchins and the kelp, and explain how the change
+              travels through the food web.
+            </p>
+            <label for="open-core-answer">Write your explanation</label>
+            <textarea id="open-core-answer" rows="5" placeholder="Write your answer here."></textarea>
+            <details>
+              <summary>Self-check guidance</summary>
+              <p>
+                Fewer otters means less predation on urchins, so the urchin population rises. More urchins graze more
+                kelp, so the kelp population falls. This is a trophic cascade: a change at the top travels down to the
+                producer. Fewer kelp plants then reduce food and shelter for other herbivores and small animals.
+              </p>
+            </details>
+          </article>
+        </section>
+
+        <!-- CORE PLENARY -->
+        <section class="plenary" id="plenary-one" aria-labelledby="plenary-one-title">
+          <div class="plenary-head">
+            <div>
+              <p class="section-kicker">PART 1 · PLENARY</p>
+              <h2 id="plenary-one-title">Exit ticket: can you read the web?</h2>
+              <p>Answer the three talk-partner questions, then take the five-question boss quiz.</p>
+            </div>
+            <div class="plenary-score" id="quiz-core-score" aria-live="polite">
+              <span>0</span><small>/ 5</small>
+            </div>
+          </div>
+          <div class="plenary-grid">
+            <div class="plenary-questions">
+              <details>
+                <summary>1 · What does an arrow in a food chain show?</summary>
+                <p>The transfer of energy from the food organism to the consumer that eats it.</p>
+              </details>
+              <details>
+                <summary>2 · Why can a pyramid of numbers be inverted?</summary>
+                <p>One large producer, such as an oak tree, can support many small consumers, so the bottom bar is narrow.</p>
+              </details>
+              <details>
+                <summary>3 · How does overharvesting a top predator reach the producers?</summary>
+                <p>Its prey increases, grazes more, and the producer population falls — a trophic cascade.</p>
+              </details>
+            </div>
+            <div class="quiz" id="quiz-core" aria-label="Part 1 boss quiz"></div>
+          </div>
+        </section>
+      </section>
+
+      <!-- ============================= PART 2 ============================= -->
+      <section class="lesson-part extended-part" id="part-two" aria-labelledby="part-two-title">
+        <header class="part-heading">
+          <p class="eyebrow">PART 2 · EXTENDED OBJECTIVES 15–19</p>
+          <h2 id="part-two-title">Follow the energy — and count the cost</h2>
+          <p>Cambridge labels these objectives “Supplement”. This lesson marks them Extended (Supplement).</p>
+          <div class="part-stats">
+            <span>5 Extended points</span>
+            <span>4 interactive labs</span>
+            <span>1 video recap</span>
+          </div>
+        </header>
+
+        <!-- EXTENDED STARTER -->
+        <section class="starter panel extended-starter" aria-labelledby="starter-two-title">
+          <div class="starter-copy">
+            <p class="section-kicker">STARTER · RETRIEVE AND SORT</p>
+            <h3 id="starter-two-title">Which pyramid is it?</h3>
+            <p>
+              Three clues, three pyramid types. Tap a clue, then tap the pyramid it describes. The first one is done for
+              you as an example.
+            </p>
+            <div id="starter-two-game" class="match-game" aria-live="polite"></div>
+          </div>
+          <figure class="photo-card starter-photo">
+            <img
+              src="/ppt-assets/sunlight-canopy.jpg"
+              alt="Sunlight streaming through the canopy of a forest"
+              loading="lazy"
+            />
+            <figcaption>Every pyramid starts with captured sunlight — but only a fraction becomes new biomass.</figcaption>
+          </figure>
+        </section>
+
+        <!-- EXTENDED KEY TERMS -->
+        <section class="glossary glossary-extended" id="key-terms-extended" aria-labelledby="glossary-two-title">
+          <div class="glossary-head">
+            <div>
+              <p class="section-kicker">THE LANGUAGE OF ENERGY</p>
+              <h3 id="glossary-two-title">6 extended terms · English + 繁體中文</h3>
+              <p class="glossary-intro">These terms carry the calculations and explanations in Part 2.</p>
+            </div>
+          </div>
+          <div class="glossary-scroll" tabindex="0" aria-label="Scrollable four-column extended key-term table">
+            <table>
+              <thead>
+                <tr><th>Keyword</th><th>繁體中文</th><th>Keyword</th><th>繁體中文</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>Pyramid of energy</td><td lang="zh-Hant">能量金字塔</td><td>Energy transfer</td><td lang="zh-Hant">能量傳遞</td></tr>
+                <tr><td>Trophic efficiency</td><td lang="zh-Hant">能量傳遞效率</td><td>Respiration</td><td lang="zh-Hant">呼吸作用</td></tr>
+                <tr><td>Heat loss</td><td lang="zh-Hant">熱量散失</td><td>Livestock</td><td lang="zh-Hant">家畜</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="glossary-note">
+            Also useful: overharvesting 過度捕撈 · foreign species 外來物種 · photosynthesis 光合作用 · decomposer 分解者.
+          </p>
+        </section>
+
+        <!-- EXTENDED OBJECTIVES -->
+        <section class="objectives panel objectives-extended" aria-labelledby="objectives-two-title">
+          <div class="objectives-head">
+            <p class="section-kicker">LEARNING OBJECTIVES · EXTENDED 15–19</p>
+            <h3 id="objectives-two-title">What · Why · How</h3>
+          </div>
+          <div class="objective-triad">
+            <div>
+              <span class="triad-number">01</span>
+              <h4>What</h4>
+              <p>Draw and interpret pyramids of energy, and explain why energy transfer between trophic levels is inefficient.</p>
+            </div>
+            <div>
+              <span class="triad-number">02</span>
+              <h4>Why</h4>
+              <p>Explain why food chains are short and why eating crops directly feeds more people than eating livestock.</p>
+            </div>
+            <div>
+              <span class="triad-number">03</span>
+              <h4>How</h4>
+              <p>Calculate percentage transfer efficiency and use energy budgets as evidence in extended answers.</p>
+            </div>
+          </div>
+        </section>
+
+        <div class="journey journey-extended">
+          <div class="stage-heading">
+            <span class="stage-badge stage-badge-coral">Stage 5</span>
+            <div>
+              <p class="section-kicker">EXTENDED 15–16 · THE ENERGY PYRAMID</p>
+              <h3>Measure the flow, not the snapshot</h3>
+            </div>
+          </div>
+          <div id="extended-group-1" class="point-list" aria-label="Extended syllabus points 15 and 16"></div>
+
+          <!-- ENERGY PYRAMID LAB -->
+          <section class="lab lab-energy" id="energy-lab" aria-labelledby="energy-lab-title">
+            <div class="lab-head">
+              <div>
+                <p class="section-kicker">INTERACTIVE LAB 05 · EXTENDED 15–16</p>
+                <h3 id="energy-lab-title">Energy pyramid lab</h3>
+                <p>
+                  Set the energy captured by the producers and the percentage passed to the next level. The bars show
+                  energy transferred to new biomass each year (kJ/m²/yr). Try 10%, then try 5% and 20%.
+                </p>
+              </div>
+              <span class="lab-badge lab-badge-coral" id="energy-badge">10% transfer</span>
+            </div>
+            <div class="energy-controls">
+              <label for="energy-input">
+                Producer energy
+                <output id="energy-output" for="energy-input">100,000 kJ/m²/yr</output>
+              </label>
+              <input id="energy-input" type="range" min="4" max="6" step="0.1" value="5" />
+              <label for="efficiency-input">
+                Transfer efficiency
+                <output id="efficiency-output" for="efficiency-input">10%</output>
+              </label>
+              <input id="efficiency-input" type="range" min="5" max="20" step="1" value="10" />
+            </div>
+            <div class="energy-stage" id="energy-stage" aria-live="polite"></div>
+            <p class="energy-note" id="energy-note"></p>
+          </section>
+
+          <div class="stage-heading">
+            <span class="stage-badge stage-badge-coral">Stage 6</span>
+            <div>
+              <p class="section-kicker">EXTENDED 17 · WHERE THE ENERGY GOES</p>
+              <h3>The 100 kJ budget</h3>
+            </div>
+          </div>
+          <div id="extended-group-2" class="point-list" aria-label="Extended syllabus point 17"></div>
+
+          <!-- ENERGY BUDGET LAB -->
+          <section class="lab lab-budget" id="budget-lab" aria-labelledby="budget-lab-title">
+            <div class="lab-head">
+              <div>
+                <p class="section-kicker">INTERACTIVE LAB 06 · EXTENDED 17</p>
+                <h3 id="budget-lab-title">Energy loss detective</h3>
+                <p>
+                  Follow 100 kJ of food through a consumer. Tap each stream to see where the energy goes, then solve the
+                  fox challenge underneath.
+                </p>
+              </div>
+            </div>
+            <div class="budget-stage" id="budget-stage" aria-live="polite"></div>
+            <div class="budget-detail" id="budget-detail">
+              <p>Select a stream to see what happens to that energy.</p>
+            </div>
+            <div class="challenge" id="efficiency-challenge" aria-live="polite"></div>
+          </section>
+
+          <div class="stage-heading">
+            <span class="stage-badge stage-badge-coral">Stage 7</span>
+            <div>
+              <p class="section-kicker">EXTENDED 18 · WHY CHAINS ARE SHORT</p>
+              <h3>Ten per cent is not much</h3>
+            </div>
+          </div>
+          <div id="extended-group-3" class="point-list" aria-label="Extended syllabus point 18"></div>
+
+          <!-- CHAIN LENGTH LAB -->
+          <section class="lab lab-length" id="length-lab" aria-labelledby="length-lab-title">
+            <div class="lab-head">
+              <div>
+                <p class="section-kicker">INTERACTIVE LAB 07 · EXTENDED 18</p>
+                <h3 id="length-lab-title">How long can a chain be?</h3>
+                <p>
+                  Start with 1,000,000 kJ/m²/yr at the producer level. Add a trophic level and watch the available
+                  energy shrink. A level needs at least 1,000 kJ/m²/yr to support a population in this model.
+                </p>
+              </div>
+              <span class="lab-badge lab-badge-coral" id="length-badge">1 level</span>
+            </div>
+            <div class="length-stage" id="length-stage" aria-live="polite"></div>
+            <div class="length-controls">
+              <label for="length-efficiency">Transfer efficiency: <output id="length-output" for="length-efficiency">10%</output></label>
+              <input id="length-efficiency" type="range" min="5" max="20" step="1" value="10" />
+              <button type="button" class="button button-coral" id="length-add">Add a trophic level</button>
+              <button type="button" class="button button-quiet" id="length-reset">Reset</button>
+            </div>
+            <p class="lab-feedback" id="length-feedback">The producer level holds 1,000,000 kJ/m²/yr.</p>
+          </section>
+
+          <div class="stage-heading">
+            <span class="stage-badge stage-badge-coral">Stage 8</span>
+            <div>
+              <p class="section-kicker">EXTENDED 19 · FEEDING PEOPLE</p>
+              <h3>Crops or livestock?</h3>
+            </div>
+          </div>
+          <div id="extended-group-4" class="point-list" aria-label="Extended syllabus point 19"></div>
+
+          <!-- CROPS LAB -->
+          <section class="lab lab-crops" id="crops-lab" aria-labelledby="crops-lab-title">
+            <div class="lab-head">
+              <div>
+                <p class="section-kicker">INTERACTIVE LAB 08 · EXTENDED 19</p>
+                <h3 id="crops-lab-title">Land-use showdown</h3>
+                <p>
+                  Start with 100,000 kJ of energy captured by a wheat crop. Compare two routes to the human plate:
+                  straight from crop to person, or through cattle first.
+                </p>
+              </div>
+            </div>
+            <div class="crops-stage" id="crops-stage" aria-live="polite"></div>
+            <div class="crops-verdict" id="crops-verdict" aria-live="polite"></div>
+            <div class="crops-caveat">
+              <strong>But wait:</strong> livestock can graze land that cannot grow crops and can digest cellulose that
+              humans cannot. The comparison assumes the animals are fed on crops grown on good farmland.
+            </div>
+          </section>
+        </div>
+
+        <!-- EXTENDED VIDEO -->
+        <section class="video-panel video-extended" id="extended-video" aria-labelledby="extended-video-title">
+          <div class="video-copy">
+            <p class="section-kicker">VIDEO RECAP · EXTENDED 15–19</p>
+            <h3 id="extended-video-title">Energy pyramids and efficiency</h3>
+            <p>
+              This Cambridge IGCSE Biology 0610 lesson is cued to <strong>11:46–14:02</strong>, covering pyramids of
+              energy, transfer efficiency, short food chains and crops versus livestock. The full video is 15:07.
+            </p>
+            <ul class="video-marks">
+              <li><span>11:46</span> Pyramids of energy</li>
+              <li><span>12:05</span> Transfer efficiency</li>
+              <li><span>13:00</span> Why chains are short</li>
+              <li><span>13:23</span> Crops versus livestock</li>
+            </ul>
+            <p>
+              <a href="https://www.youtube.com/watch?v=dnXRbSCi04M&amp;t=706s" target="_blank" rel="noreferrer"
+                >Open the full lesson · IGCSE Study Buddy</a
+              >
+            </p>
+          </div>
+          <div class="video-frame">
+            <iframe
+              src="https://www.youtube-nocookie.com/embed/dnXRbSCi04M?start=706&amp;end=842&amp;rel=0"
+              title="Cambridge IGCSE Biology 0610: pyramids of energy and energy transfer, Extended recap"
+              loading="lazy"
+              referrerpolicy="strict-origin-when-cross-origin"
+              allow="accelerometer; encrypted-media; picture-in-picture; web-share"
+              allowfullscreen
+            ></iframe>
+          </div>
+        </section>
+
+        <!-- EXTENDED OPEN RESPONSE -->
+        <section class="response-panel response-extended" aria-labelledby="open-extended-title">
+          <p class="section-kicker">OPEN-ENDED PRACTICE · EXTENDED</p>
+          <h3 id="open-extended-title">Explain the short chain</h3>
+          <article class="open-response">
+            <h4>Why stop at four?</h4>
+            <p>
+              A student says, “A food chain could easily have ten trophic levels if each animal just ate the one below
+              it.” Use the idea of energy transfer efficiency to evaluate this claim. Include a calculation with 10%
+              transfer in your answer.
+            </p>
+            <label for="open-extended-answer">Write your explanation</label>
+            <textarea id="open-extended-answer" rows="5" placeholder="Write your answer here."></textarea>
+            <details>
+              <summary>Self-check guidance</summary>
+              <p>
+                Only about 10% of the energy at one level becomes new biomass at the next. Starting with 1,000,000 kJ,
+                level 2 receives 100,000 kJ, level 3 10,000 kJ, level 4 1,000 kJ and level 5 only 100 kJ. After four or
+                five transfers there is too little energy to support another population, so chains usually have fewer
+                than five trophic levels. Energy is also lost as heat in respiration, in faeces and in uneaten parts.
+              </p>
+            </details>
+          </article>
+        </section>
+
+        <!-- EXTENDED PLENARY -->
+        <section class="plenary plenary-extended" id="plenary-two" aria-labelledby="plenary-two-title">
+          <div class="plenary-head">
+            <div>
+              <p class="section-kicker">PART 2 · PLENARY</p>
+              <h2 id="plenary-two-title">Exit ticket: follow the joules</h2>
+              <p>Three quick explanations, then the five-question pyramid challenge.</p>
+            </div>
+            <div class="plenary-score" id="quiz-extended-score" aria-live="polite">
+              <span>0</span><small>/ 5</small>
+            </div>
+          </div>
+          <div class="plenary-grid">
+            <div class="plenary-questions">
+              <details>
+                <summary>1 · Why is an energy pyramid always upright?</summary>
+                <p>Energy is lost at every transfer, so each level contains less energy than the level below.</p>
+              </details>
+              <details>
+                <summary>2 · Give two reasons energy is lost between trophic levels.</summary>
+                <p>Heat released during respiration; energy in faeces or excretory waste; parts of the food uneaten.</p>
+              </details>
+              <details>
+                <summary>3 · Why does eating crops feed more people than eating livestock fed on crops?</summary>
+                <p>The direct route has one fewer transfer, so less energy is lost before it reaches people.</p>
+              </details>
+            </div>
+            <div class="quiz quiz-extended" id="quiz-extended" aria-label="Part 2 pyramid challenge"></div>
+          </div>
+        </section>
+      </section>
+    </main>
+
+    <footer class="site-footer" id="sources">
+      <div class="footer-inner">
+        <div>
+          <p class="section-kicker">SYLLABUS ALIGNMENT</p>
+          <p>
+            Aligned to Cambridge IGCSE Biology 0610, 2026–2028 syllabus, section 19.2 “Food chains and food webs”
+            (Core 1–14; Supplement 15–19).
+          </p>
+          <p>
+            <a href="https://www.cambridgeinternational.org/Images/697203-2026-2028-syllabus.pdf" target="_blank" rel="noreferrer"
+              >Open the official Cambridge syllabus PDF</a
+            >
+          </p>
+        </div>
+        <div class="footer-meta">
+          <p>19 syllabus points · 8 interactive labs · 2 video recaps</p>
+          <p>Core 1–14 · Extended (Supplement) 15–19</p>
+          <p class="footer-credit">
+            Photographs from the supplied lesson deck and Wikimedia Commons; individual credits sit beneath each photo.
+          </p>
+          <a class="back-to-top" href="#top">Back to the top ↑</a>
+        </div>
+      </div>
+    </footer>
+
+    <canvas id="confetti" aria-hidden="true"></canvas>
+    <script type="module" src="/src/app.js?v=20261210b"></script>
+  </body>
+</html>
