@@ -162,7 +162,8 @@ h1, h2, h3, h4 { font-family: var(--serif); line-height: 1.08; font-weight: 600;
   letter-spacing: 0.12em;
   line-height: 1.35;
 }
-.hero .eyebrow { display: flex; align-items: center; gap: 0.55rem; color: #f2c879; }
+.hero .eyebrow { display: flex; flex-wrap: wrap; align-items: center; gap: 0.15rem 0.55rem; color: #f2c879; }
+.hero .eyebrow-part { white-space: nowrap; }
 .eyebrow-mark { display: inline-flex; flex: 0 0 auto; width: 1.15rem; height: 1.15rem; color: #f0c05a; }
 .eyebrow-mark svg { width: 100%; height: 100%; fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round; }
 .hero h1 {
@@ -1081,6 +1082,7 @@ input[type='range'] { width: 100%; height: 1.6rem; accent-color: var(--coral); c
       linear-gradient(135deg, #0d2a20 0%, #143a2c 46%, #1b4a35 100%);
   }
   .sun-disc, .sun-rays { display: none; }
+  .hero .eyebrow-sep { display: none; }
   .hero h1 { font-size: clamp(2.45rem, 8.6vw, 3.6rem); }
   .lesson-part { padding: 2.4rem 0 2.8rem; }
   .part-heading { text-align: left; }
