@@ -88,7 +88,7 @@ The sea otter image was given `object-position: 38% 70%` so the animal stays in 
 
 ## 5. Interaction and layout QA
 
-Automated Playwright suite (`qa_interactions.py`) exercised every interactive at 1440 × 1000 and 390 × 844:
+Automated Playwright suite (`qa_interactions.py`) exercised every interactive at 1440 × 1000 and 390 × 844. **Final run: 46 of 46 checks passed.**
 
 - 19 cards: 14 Core + 5 Extended, syllabus labels `19.2.1`–`19.2.19` in order.
 - 24 glossary cells (12 terms × English + 繁體中文); hide-Chinese, hide-English, reveal-on-tap and reset all work. Hide Chinese masks the 12 Chinese cells (the suite's first expectation of 6 was a test bug, corrected).
